@@ -15,5 +15,5 @@ A responsive Google homepage clone built using only HTML and CSS .
 - 💻 Built using only HTML & CSS
 - ⚡ Clean and Organized Code
 
-
+⭐ If you like this project, don't forget to Star ⭐ the repository!
 
